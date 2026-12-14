@@ -1,4 +1,22 @@
-# Silicium — site vitrine d'atelier de réparation (démonstration)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="vitrine-silicium" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
+
+<p align="center"><b>Site vitrine d'atelier de réparation, trilingue FR/EN/AR : estimateur de devis et suivi par ticket.</b></p>
+
+<p align="center">
+  <a href="https://silicium-demo.netlify.app"><img alt="démo: en ligne" src="https://img.shields.io/badge/d%C3%A9mo-en%20ligne-4338ca?style=for-the-badge&labelColor=1f2328"></a>
+  <img alt="langues: FR · EN · AR" src="https://img.shields.io/badge/langues-FR%20%C2%B7%20EN%20%C2%B7%20AR-3a4048?style=for-the-badge&labelColor=1f2328">
+</p>
+
+<p align="center">
+  <a href="#lancer">Lancer</a> •
+  <a href="#adapter-à-un-vrai-client">Adapter à un vrai client</a> •
+  <a href="#photos">Photos</a>
+</p>
 
 Quatrième site vitrine du portfolio freelance. **Établissement fictif** (Tanger) : adresse,
 téléphone, tarifs et tickets de suivi sont des exemples, et le pied de page le dit.

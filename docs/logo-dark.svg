@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 170" width="444" height="170" role="img" aria-label="vitrine-silicium">
+  <title>vitrine-silicium</title>
+  <g transform="translate(0.0 0.0) scale(1.0)"><rect x="30" y="40" width="80" height="80" rx="10" fill="#f2f2ee"/><rect x="50" y="60" width="40" height="40" rx="5" fill="#0d1117"/>
+  <path d="M46 26 v14 M70 26 v14 M94 26 v14 M46 120 v14 M70 120 v14 M94 120 v14 M16 56 h14 M16 80 h14 M16 104 h14 M110 56 h14 M110 80 h14 M110 104 h14" stroke="#f2f2ee" stroke-width="6" stroke-linecap="round"/>
+  <path d="M100 150 L132 118" stroke="#a5b4fc" stroke-width="12" stroke-linecap="round"/><circle cx="138" cy="110" r="14" fill="none" stroke="#a5b4fc" stroke-width="8"/></g>
+  <text x="188.0" y="92.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="#f2f2ee" textLength="232.5" lengthAdjust="spacingAndGlyphs">Silicium</text>
+  <text x="191.0" y="136.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#a5b4fc" letter-spacing="12" textLength="169.9" lengthAdjust="spacingAndGlyphs">ATELIER</text>
+</svg>
